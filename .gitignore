@@ -1,0 +1,15 @@
+# PlatformIO / build artifacts
+.pio/
+.vscode/
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local archives / backups
+*.zip
+
+# OS files
+Thumbs.db
+.DS_Store
